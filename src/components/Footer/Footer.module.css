@@ -1,0 +1,21 @@
+.footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 1.5rem 1rem;
+}
+
+.footer p {
+  margin-bottom: 0.5rem;
+}
+
+.social a {
+  margin: 0 0.5rem;
+  color: #ccc;
+  font-size: 0.9rem;
+  transition: color 0.3s;
+}
+
+.social a:hover {
+  color: #ff6600;
+}
